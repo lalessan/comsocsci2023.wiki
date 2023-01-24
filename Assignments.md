@@ -1,6 +1,4 @@
 
-
-
 ### <a name="timeline"></a>Timeline
 
 _Assignment 1_  
