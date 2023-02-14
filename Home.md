@@ -25,3 +25,8 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
   * __Reading__: [Power laws, Pareto distributions and Zipf’s law](https://www.cs.cornell.edu/courses/cs6241/2019sp/readings/Newman-2005-distributions.pdf) Read the introduction and skim through the rest of the article.   
 
+[Week 4: Networks 1 - Building the Network](https://nbviewer.org/github/lalessan/comsocsci2023/blob/master/lectures/Week4.ipynb) Today we learn about networks and how we can use them to understand social systems. We will start from the theory. There will be some video lectures + some reading, where we'll answer some important questions, such as "Why would anyone care about networks" and "How can you use Python to study networks". Then, we will put the learning into practice. We will build the social network of Computational Social Scientists and run some initial analyses.
+ * __Reading__: [Chapters 1 and 2 of the Network Science book](http://networksciencebook.com/chapter/1)
+
+
+
