@@ -1,10 +1,8 @@
-### <a name="assignments"></a>Assignments 
-[Assignment1](https://nbviewer.org/github/lalessan/comsocsci2023/blob/master/assignments/Assignment1.ipynb)
 
 
 ### <a name="timeline"></a>Timeline
 
-_Assignment 1_  
+[_Assignment 1_](https://nbviewer.org/github/lalessan/comsocsci2023/blob/master/assignments/Assignment1.ipynb)
 Posted: During Lecture 4  
 Due: Tuesday, Feb 28th, 23:59
 
