@@ -36,5 +36,5 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 [Week 6: Networks III - Centrality, Assortativity and Communities]()
 
- * __Reading__: [Chapter 7 of the Network Science book](http://networksciencebook.com/chapter/7).  The most important sections are 7.1 to 7.3.    [Chapter 9 of the Network Science book](http://networksciencebook.com/chapter/9).  You can skip 9.3, 9.5 and 9.7.
+ * __Reading__: [Chapter 7 of the Network Science book](http://networksciencebook.com/chapter/7)(the most important sections are 7.1 to 7.3); [Chapter 9 of the Network Science book](http://networksciencebook.com/chapter/9) (you can skip 9.3, 9.5 and 9.7).
 
